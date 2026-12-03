@@ -4,7 +4,7 @@ A customizable 88key keyboard.
 
 ![EPOMAKER TH85 Pro](https://raw.githubusercontent.com/Linyer-qwq/image/main/EPOMAKER TH85 Pro.jpg)
 
-* Keyboard Maintainer: [LiWenLiu](https://github.com/LiuLiuQMK)
+* Keyboard Maintainer: [Epomaker](https://github.com/Epomaker)
 * Hardware Supported: EPOMAKER TH85 Pro PCB with es32fs026 microcontroller
 
 Make example for this keyboard (after setting up your build environment):
